@@ -389,3 +389,5 @@ An interactive plot of the forecast using Dygraphs can be made with the command 
 
 More details about the options available for each method are available in the docstrings, for example, via `?prophet` or `?fit.prophet`. This documentation is also available in the [reference manual](https://cran.r-project.org/web/packages/prophet/prophet.pdf) on CRAN.
 
+
+# updated 2023-02-20T16:51:02
