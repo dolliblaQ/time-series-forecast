@@ -281,3 +281,5 @@ class StanBackendEnum(Enum):
             return StanBackendEnum[name].value
         except KeyError as e:
             raise ValueError(f"Unknown stan backend: {name}") from e
+
+# updated 2023-09-18T17:09:28
