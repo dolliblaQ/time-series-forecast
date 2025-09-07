@@ -1937,3 +1937,5 @@ class Prophet(object):
             weekly_start=weekly_start, yearly_start=yearly_start,
             figsize=figsize
         )
+
+# updated 2025-09-07T01:31:02
